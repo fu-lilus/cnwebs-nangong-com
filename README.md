@@ -1,2 +1,28 @@
-# cnwebs-nangong-com
-南宫体育 - https://cnwebs-nangong.com
+# 南宫体育
+
+欢迎访问 **南宫体育** 官方网站 [https://cnwebs-nangong.com](https://cnwebs-nangong.com)。南宫体育是一个专注于体育资讯、赛事动态与运动文化的在线平台，致力于为用户提供真实、及时、丰富的体育内容。
+
+## 简介
+
+南宫体育依托 [https://cnwebs-nangong.com](https://cnwebs-nangong.com) 这一域名，汇聚了各类体育项目的最新消息、深度分析以及互动社区功能。无论您是对足球、篮球、网球等主流运动感兴趣，还是关注小众体育项目，南宫体育都能为您提供有价值的信息。
+
+## 特点
+
+- **内容全面**：覆盖国内外多项体育赛事，涵盖比赛结果、选手专访、赛事预测等。
+- **更新及时**：南宫体育团队持续跟踪体育动态，确保用户获取第一手资讯。
+- **界面友好**：网站 [https://cnwebs-nangong.com](https://cnwebs-nangong.com) 设计简洁，便于浏览和搜索。
+- **社区互动**：用户可在南宫体育平台参与讨论、分享观点，与其他体育爱好者交流。
+
+## 访问方式
+
+您可以通过以下方式访问南宫体育：
+
+- 直接访问官网：[https://cnwebs-nangong.com](https://cnwebs-nangong.com)
+- 在浏览器中搜索“南宫体育”即可找到相关入口。
+
+## 注意事项
+
+- 南宫体育仅提供体育资讯与信息服务，不涉及任何赌博、博彩或非法内容。
+- 请遵守 GitHub 社区规范及当地法律法规，合理使用本平台。
+
+感谢您对南宫体育的关注，期待在 [https://cnwebs-nangong.com](https://cnwebs-nangong.com) 与您相遇！

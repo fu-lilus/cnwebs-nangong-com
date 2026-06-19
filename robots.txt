@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fu-lilus.github.io/cnwebs-nangong-com/sitemap.xml
